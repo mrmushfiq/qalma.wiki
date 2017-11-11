@@ -8,4 +8,4 @@ QAMLA requires Matlab installed on a computer with Signal processing toolbox, Im
 4.	To start QALMA main GUI (Fig 2.), type in the Command Window:
 qalma
 ![](http://i66.tinypic.com/2zg5942.png)
-![](http://i68.tinypic.com/2ew05lv.png)
+![](http://i66.tinypic.com/bijv6f.png)
