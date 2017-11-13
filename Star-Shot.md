@@ -4,7 +4,7 @@ QALMA star shot module comes with both automatic and manual mode. Star shot imag
 
 Fig 3: QALMA star shot window 
 
-2.1 Automatic Mode
+### 2.1 Automatic Mode
 QALMA Star Shot module be opened from the main window or simply type ‘star_shot’ in the MATLAB command window. Next, the user can follow the procedure below:
 
 1.	Click the “Browse Image” and load ‘img_star_shot.tif’ from the ‘samples’ folder provided with the package.
@@ -17,7 +17,7 @@ QALMA Star Shot module be opened from the main window or simply type ‘star_sho
 8.	Click ‘image’ if you want to analyze another image. 
 9.	Go to QALMA main window by clicking ‘Home’. 
 
-2.2 Manual Mode:
+### 2.2 Manual Mode:
 
 QALMA can be used in automatic mode most of the time. In case, the software cannot detect even number of legs it will pop a massage to the user to choose an initial point. To activate the manual mode, the user must check the checkboxes ‘Activated’ and ‘Choose Center’. Then click somewhere in the image, preferably around the center. Rest of the procedure is same as the automatic mode.
 
@@ -25,15 +25,11 @@ QALMA can be used in automatic mode most of the time. In case, the software cann
 
 Fig 4: QALMA Star Shot Analysis 
 
-2.3 Inverting Images: 
+### 2.3 Inverting Images: 
 
 Image provided with the QALMA package has branches with lower intensity. If you have an image with higher intensity branches than the background check the boxes for ‘Activated’ and ‘Invert’. Before processing the image QALMA will invert the image automatically.
 
-
-
-
-
-2.4 Miscellaneous:
+### 2.4 Miscellaneous:
 
 In case, the software is not detecting the branches as shown in the result (fig. 4) and the radius of the circle is not as expected, the user must try changing the parameters of ‘winer2’ and ‘moving average’ filers.
 
