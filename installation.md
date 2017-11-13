@@ -9,8 +9,10 @@ QAMLA requires Matlab installed on a computer with Signal processing toolbox, Im
 qalma
 ![](http://i66.tinypic.com/2zg5942.png)
 ![](http://i66.tinypic.com/bijv6f.png)
+
 Fig. 1. Set up
 
 ![](http://i67.tinypic.com/2hr1z42.png)
+
 Fig. 2. QALMA main window
 
