@@ -4,7 +4,7 @@ QALMA Picket Fence window can be opened by clicking the ‘Picket Fence’ butto
 
 Fig. 5: QALMA Picket Fence window
 
-###3.1 Analysis:
+### 3.1 Analysis:
 
  Picket fence analysis can be performed simply by following the procedure below:
 
@@ -23,24 +23,24 @@ Fig. 5: QALMA Picket Fence window
 
 Fig. 6: Picket fence analysis.
 
-3.2 Adjusting Profile window (width) and level (center):
+### 3.2 Adjusting Profile window (width) and level (center):
 
 If you are using QALMA for the first time for your system, you might need to adjust the parameters, in case the default parameters could not generate expected result (fig. 6). 
 
 ![](http://i65.tinypic.com/208hdhg.jpg)
 
-###Fig. 7: Adjusting the profile width
+Fig. 7: Adjusting the profile width
 
 A.1: If the position of the center ‘*’ is not located at the at the center (horizontally) of the leaves, then profile level is needed to be changed. Please increase or decrease the default number to shift the ‘*’ to the right or left. Even if the asterisk seems to be at the center, changing the level two or three pixels can drastically improve the result. 
 
 A.2: The next step is to adjust the profile window (width). After following the steps 1-5 in section 2.1 check the box ‘Profile (H)’. Then an additional window will pop up with a horizontal profile. You can also keep it checked initially which will result in same outcome. As shown in the fig. 7, the two vertical red lines should enclose only one minima. Please, increase or decrease the values at the “Left” or “Right” text boxes on in window to move the change the position of the left and right window. To make these parameter changes permanent please see section 7.
 
 
-###3.3 Adjusting the filters:
+### 3.3 Adjusting the filters:
 
 Expected results might not be achieved due to the existing noise on the image depending on the quality of the imaging system. The user is expected to try different values of Weiner2 and moving average filters until desired result is achieved (fig. 6).
 
-###3.4 Magnify:
+### 3.4 Magnify:
 
 A magnification glass will appear once the ‘Magnification’ button is clicked (fig. 8). It can be turned off by clicking the same button again and pressing ‘Esc’ on the keyboard. 
 
