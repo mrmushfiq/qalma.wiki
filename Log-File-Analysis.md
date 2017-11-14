@@ -1,5 +1,3 @@
-## 5 Log file analysis
-
 Dynalog analysis or log file analysis module is the simplest of all the modules available in QALMA. It can be opened from the main window or simply by typing ‘dynalog’ in the command window. The log file analysis can be performed using the following procedures:
 
 ![](http://i66.tinypic.com/ir6l2c.jpg)
