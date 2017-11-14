@@ -1,0 +1,1 @@
+[Star Shot](https://github.com/mrmushfiq/qalma/wiki/Star-Shot) 
