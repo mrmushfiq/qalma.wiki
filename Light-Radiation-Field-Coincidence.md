@@ -6,7 +6,7 @@ The light radiation field coincidence test can be performed using QALMA followin
 
 Fig. 13: In-house built phantom for light radiation field coincidence test
 
-6.1 Image acquisition
+### 6.1 Image acquisition
 
 1.	The gantry, collimator and couch were set to 0 degree (IEC convention)
 2.	The phantom (Fig 13) was built using a graph paper glued on the cork board, four board pins (BBs) at the corners of 10 x 10 cm square and a board pin at the center. The phantom was setup at 100 cm SSD on the table and aligned with the 10 x 10 light field set according to machine parameters. 
@@ -15,7 +15,7 @@ Fig. 13: In-house built phantom for light radiation field coincidence test
 5.	An image is acquired for 10 x 10 cm field size. 
 
 
-6.2 Analysis 
+### 6.2 Analysis 
 
 QALMA light radiation field coincidence module can be accessed from the main window or simply by typing ‘ci’ in the command window. The coincidence can be checked using the following procedure:
 
@@ -23,7 +23,7 @@ QALMA light radiation field coincidence module can be accessed from the main win
 
 Fig 14: Light radiation field coincidence (automatic mode)
 
-6.2.1 Automatic Mode:
+### 6.2.1 Automatic Mode:
 
 1.	Load the image desired to be analyzed. To follow this example, the user can load the provided image ‘light_radiation.dcm’ from the ‘samples’ folder. The next step is to adjust the parameters. The default parameters are optimized for the sample image. Four small circles locate the position of the BBs. See Section 7 to make permanents change to the parameters.
 2.	Check the number of BBs. If it’s not 4 then we need to adjust parameters.
@@ -37,7 +37,7 @@ Fig 14: Light radiation field coincidence (automatic mode)
 10.	Click ‘Reset’ to get the default parameters back.
 
 
-6.2.2 Manual Mode:
+### 6.2.2 Manual Mode:
 
 Instead of the automatic mode, one can use the manual mode where the user can choose the BBs manually using the following procedure (Fig 15):
 
