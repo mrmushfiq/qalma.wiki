@@ -6,4 +6,4 @@ Welcome to the QALMA documentation. QALMA is a Matlab based toolkit with GUI for
 *  [Winston-Lutz](https://github.com/mrmushfiq/qalma/wiki/Winston-Lutz)
 *  [Log File Analysis](https://github.com/mrmushfiq/qalma/wiki/Log-File-Analysis)
 *  [Light-radiation field coincidence](https://github.com/mrmushfiq/qalma/wiki/Light-Radiation-Field-Coincidence)
-
+*  [Customizing QALMA](https://github.com/mrmushfiq/qalma/wiki/Customizing-QALMA)
