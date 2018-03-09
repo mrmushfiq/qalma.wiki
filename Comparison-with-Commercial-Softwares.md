@@ -3,7 +3,7 @@
 **QALMA** result: 0.375 mm ~ 0.38 mm
 ![](http://i63.tinypic.com/33bjqmh.jpg)
 
-**Dose Lab**: Result: 0.38 mm
+**Dose Lab<sup>TM</sup>**: Result: 0.38 mm
 ![](http://i68.tinypic.com/2jee97q.jpg)
 
 ### Star-shot:
@@ -12,7 +12,7 @@
 
 ![](http://i63.tinypic.com/2q0n8fc.jpg)
 
-**FilmQA Pro** result: 0.6 mm
+**FilmQA Pro<sup>TM</sup>** result: 0.6 mm
 
 ![](http://i67.tinypic.com/dh4nwg.jpg)
 
@@ -23,7 +23,7 @@ Edge gaps between two leaves for five pickets produced by **QALMA** using picket
 ![](http://i66.tinypic.com/2n2302p.jpg)
 
 
-Edge gaps between two leaves for five pickets produced by **PipsPro** using picket fence image.
+Edge gaps between two leaves for five pickets produced by **PipsPro<sup>TM</sup>** using picket fence image.
 
 ![](http://i67.tinypic.com/2vbrm7t.jpg)
 
